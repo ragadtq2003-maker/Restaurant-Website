@@ -1,0 +1,858 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Zad Al Dar | زاد الدار</title>
+
+    <!-- Bootstrap CSS -->
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+          rel="stylesheet">
+
+    <!-- Google Font -->
+
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap"
+          rel="stylesheet">
+
+    <!-- CSS Style -->
+
+    <style>
+
+        /* General Font */
+
+        body {
+            font-family: 'Cairo', sans-serif;
+            font-size: 17px;
+            font-weight: 500;
+            color: #493326;
+            background-color: #F5EFE3;
+        }
+
+        /* Navbar */
+
+        .navbar-brand {
+            font-size: 24px;
+            font-weight: 800;
+        }
+
+        .nav-link {
+            font-size: 18px;
+            font-weight: 700;
+        }
+
+        /* Restaurant Name */
+
+        #home h1 {
+            font-size: 65px;
+            font-weight: 900;
+            color: #722F37;
+        }
+
+        #home h2 {
+            font-size: 35px;
+            font-weight: 800;
+        }
+
+        /* Restaurant Slogan */
+
+        #home .lead {
+            font-size: 24px;
+            font-weight: 700;
+            color: #722F37;
+        }
+
+        /* About Restaurant */
+
+        #about p {
+            font-size: 18px;
+            font-weight: 500;
+            line-height: 1.8;
+        }
+
+        /* Menu Title */
+
+        #menu h2 {
+            font-size: 36px;
+            font-weight: 800;
+            color: #722F37;
+        }
+
+        /* Dish Names */
+
+        .card-title {
+            font-size: 23px;
+            font-weight: 800;
+            color: #722F37;
+        }
+
+        .card-text {
+            font-size: 16px;
+            font-weight: 500;
+            color: #493326;
+        }
+
+        /* Prices */
+
+        .badge {
+            font-size: 16px;
+            font-weight: 700;
+        }
+
+        /* Buttons */
+
+        .btn {
+            font-weight: 700;
+        }
+
+        /* Contact Title */
+
+        #contact h2 {
+            font-size: 36px;
+            font-weight: 800;
+            color: #722F37;
+        }
+
+        /* Modal */
+
+        .modal-title {
+            font-size: 22px;
+            font-weight: 800;
+        }
+
+        .form-label {
+            font-weight: 700;
+        }
+
+        /* Card Images */
+
+        #menu .card-img-top {
+            height: 230px;
+            object-fit: cover;
+        }
+
+        /* Hover Effect */
+
+        #menu .card {
+            transition: transform 0.3s ease,
+                        box-shadow 0.3s ease;
+        }
+
+        #menu .card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 10px 20px
+                        rgba(0, 0, 0, 0.2) !important;
+        }
+
+        /* Responsive Font */
+
+        @media (max-width: 768px) {
+
+            #home h1 {
+                font-size: 45px;
+            }
+
+            #home h2 {
+                font-size: 28px;
+            }
+
+            #home .lead {
+                font-size: 20px;
+            }
+
+            #menu h2 {
+                font-size: 28px;
+            }
+
+            #contact h2 {
+                font-size: 28px;
+            }
+
+            .navbar-brand {
+                font-size: 20px;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+
+    <!-- 1. Navbar -->
+
+    <nav class="navbar navbar-expand-lg navbar-dark"
+         style="background-color: #722F37;">
+
+        <div class="container">
+
+            <a class="navbar-brand" href="#home">
+                Zad Al Dar | زاد الدار
+            </a>
+
+            <button class="navbar-toggler"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#navbarNav"
+                    aria-label="Toggle navigation">
+
+                <span class="navbar-toggler-icon"></span>
+
+            </button>
+
+            <div class="collapse navbar-collapse"
+                 id="navbarNav">
+
+                <ul class="navbar-nav ms-auto">
+
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#home">
+                            Home
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about">
+                            About Us
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#menu">
+                            Menu
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">
+                            Contact
+                        </a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+    </nav>
+
+
+    <!-- 2. Hero & About Us Section -->
+
+    <section id="home" class="py-5"
+             style="background-color: #F5EFE3;">
+
+        <div class="container">
+
+            <div class="row align-items-center g-4">
+
+                <!-- Restaurant Information -->
+
+                <div class="col-12 col-lg-6 text-center">
+
+                    <h1>زاد الدار</h1>
+
+                    <h2>Zad Al Dar</h2>
+
+                    <p class="lead">
+                        من تراثنا إلى مائدتكم
+                    </p>
+
+                    <div id="about">
+
+                        <p>
+                            Zad Al Dar is a traditional Palestinian
+                            restaurant that brings the authentic
+                            flavors of Palestine to your table.
+                        </p>
+
+                        <p>
+                            Our dishes are inspired by traditional
+                            recipes and prepared with love and
+                            fresh ingredients.
+                        </p>
+
+                    </div>
+
+                    <a href="#menu"
+                       class="btn btn-success px-4 py-2 m-1">
+
+                        Explore Menu
+
+                    </a>
+
+                    <button type="button"
+                            class="btn btn-outline-dark px-4 py-2 m-1"
+                            data-bs-toggle="modal"
+                            data-bs-target="#bookingModal">
+
+                        Book a Table
+
+                    </button>
+
+                </div>
+
+                <!-- Restaurant Image -->
+
+                <div class="col-12 col-lg-6">
+
+                    <img src="images/restaurant.jpg"
+                         class="img-fluid rounded shadow"
+                         alt="Zad Al Dar Restaurant">
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- 3. Menu Section -->
+
+    <section id="menu" class="py-5"
+             style="background-color: #F5EFE3;">
+
+        <div class="container">
+
+            <h2 class="text-center mb-2">
+                Our Menu | قائمة الطعام
+            </h2>
+
+            <p class="text-center fw-semibold mb-5">
+                Authentic Palestinian Dishes
+            </p>
+
+            <div class="row g-4 justify-content-center">
+
+
+                <!-- Maqluba -->
+
+                <div class="col-12 col-md-6 col-lg-4">
+
+                    <div class="card h-100 shadow-sm">
+
+                        <img src="images/maqluba.jpg"
+                             class="card-img-top"
+                             alt="Maqluba">
+
+                        <div class="card-body">
+
+                            <h5 class="card-title">
+                                Maqluba | مقلوبة
+                            </h5>
+
+                            <p class="card-text">
+                                Traditional rice with chicken
+                                and vegetables.
+                            </p>
+
+                            <span class="badge bg-success">
+                                35 ₪
+                            </span>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Musakhan -->
+
+                <div class="col-12 col-md-6 col-lg-4">
+
+                    <div class="card h-100 shadow-sm">
+
+                        <img src="images/musakhan.webp"
+                             class="card-img-top"
+                             alt="Musakhan">
+
+                        <div class="card-body">
+
+                            <h5 class="card-title">
+                                Musakhan | مسخن
+                            </h5>
+
+                            <p class="card-text">
+                                Chicken with sumac, onions,
+                                and traditional taboon bread.
+                            </p>
+
+                            <span class="badge bg-success">
+                                40 ₪
+                            </span>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Maftoul -->
+
+                <div class="col-12 col-md-6 col-lg-4">
+
+                    <div class="card h-100 shadow-sm">
+
+                        <img src="images/maftoul.jpg"
+                             class="card-img-top"
+                             alt="Maftoul">
+
+                        <div class="card-body">
+
+                            <h5 class="card-title">
+                                Maftoul | مفتول
+                            </h5>
+
+                            <p class="card-text">
+                                Palestinian couscous with
+                                chicken and chickpeas.
+                            </p>
+
+                            <span class="badge bg-success">
+                                30 ₪
+                            </span>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Qedra -->
+
+                <div class="col-12 col-md-6 col-lg-4">
+
+                    <div class="card h-100 shadow-sm">
+
+                        <img src="images/qedra.jpg"
+                             class="card-img-top"
+                             alt="Qedra">
+
+                        <div class="card-body">
+
+                            <h5 class="card-title">
+                                Qedra | قدرة
+                            </h5>
+
+                            <p class="card-text">
+                                Traditional Palestinian rice
+                                with meat and spices.
+                            </p>
+
+                            <span class="badge bg-success">
+                                45 ₪
+                            </span>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Kunafa -->
+
+                <div class="col-12 col-md-6 col-lg-4">
+
+                    <div class="card h-100 shadow-sm">
+
+                        <img src="images/kanafa.jpg"
+                             class="card-img-top"
+                             alt="Kunafa">
+
+                        <div class="card-body">
+
+                            <h5 class="card-title">
+                                Kunafa | كنافة
+                            </h5>
+
+                            <p class="card-text">
+                                Traditional Nabulsi dessert
+                                with cheese and sweet syrup.
+                            </p>
+
+                            <span class="badge bg-success">
+                                15 ₪
+                            </span>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- 4. Contact Section -->
+
+    <section id="contact" class="py-5"
+             style="background-color: #D2B48C;">
+
+        <div class="container">
+
+            <h2 class="text-center mb-3">
+                Contact Us | تواصل معنا
+            </h2>
+
+            <p class="text-center mb-4">
+                We would love to hear from you!
+            </p>
+
+            <div class="row justify-content-center">
+
+                <div class="col-12 col-md-8 col-lg-6">
+
+                    <form id="contactForm">
+
+                        <!-- Full Name -->
+
+                        <div class="mb-3">
+
+                            <label for="contactName"
+                                   class="form-label">
+
+                                Full Name
+
+                            </label>
+
+                            <input type="text"
+                                   id="contactName"
+                                   class="form-control"
+                                   placeholder="Enter your name"
+                                   required>
+
+                        </div>
+
+                        <!-- Email -->
+
+                        <div class="mb-3">
+
+                            <label for="contactEmail"
+                                   class="form-label">
+
+                                Email
+
+                            </label>
+
+                            <input type="email"
+                                   id="contactEmail"
+                                   class="form-control"
+                                   placeholder="Enter your email"
+                                   required>
+
+                        </div>
+
+                        <!-- Message -->
+
+                        <div class="mb-3">
+
+                            <label for="message"
+                                   class="form-label">
+
+                                Message
+
+                            </label>
+
+                            <textarea id="message"
+                                      class="form-control"
+                                      rows="4"
+                                      placeholder="Write your message"
+                                      required></textarea>
+
+                        </div>
+
+                        <!-- Send Button -->
+
+                        <button type="submit"
+                                class="btn text-white w-100"
+                                style="background-color: #722F37;">
+
+                            Send Message
+
+                        </button>
+
+                        <!-- Contact Alert -->
+
+                        <div id="contactAlert"
+                             class="alert alert-success mt-3 d-none"
+                             role="status">
+
+                            Form completed successfully.
+                            Demo only: no message was sent.
+
+                        </div>
+
+                    </form>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- 5. Footer -->
+
+    <footer class="text-center text-white py-4"
+            style="background-color: #722F37;">
+
+        <h5 class="fw-bold">
+            Zad Al Dar | زاد الدار
+        </h5>
+
+        <p class="mb-0">
+            من تراثنا إلى مائدتكم
+        </p>
+
+    </footer>
+
+
+    <!-- 6. Booking Modal -->
+
+    <div class="modal fade"
+         id="bookingModal"
+         tabindex="-1"
+         aria-labelledby="bookingTitle"
+         aria-hidden="true">
+
+        <div class="modal-dialog modal-dialog-centered">
+
+            <div class="modal-content">
+
+                <!-- Modal Header -->
+
+                <div class="modal-header text-white"
+                     style="background-color: #722F37;">
+
+                    <h5 class="modal-title" id="bookingTitle">
+                        Book a Table | حجز طاولة
+                    </h5>
+
+                    <button type="button"
+                            class="btn-close btn-close-white"
+                            data-bs-dismiss="modal"
+                            aria-label="Close">
+
+                    </button>
+
+                </div>
+
+                <form id="bookingForm">
+
+                    <!-- Modal Body -->
+
+                    <div class="modal-body"
+                         style="background-color: #F5EFE3;">
+
+                        <!-- Full Name -->
+
+                        <div class="mb-3">
+
+                            <label for="fullName"
+                                   class="form-label">
+
+                                Full Name
+
+                            </label>
+
+                            <input type="text"
+                                   id="fullName"
+                                   class="form-control"
+                                   placeholder="Enter your name"
+                                   required>
+
+                        </div>
+
+                        <!-- Email -->
+
+                        <div class="mb-3">
+
+                            <label for="email"
+                                   class="form-label">
+
+                                Email
+
+                            </label>
+
+                            <input type="email"
+                                   id="email"
+                                   class="form-control"
+                                   placeholder="Enter your email"
+                                   required>
+
+                        </div>
+
+                        <!-- Date -->
+
+                        <div class="mb-3">
+
+                            <label for="date"
+                                   class="form-label">
+
+                                Date
+
+                            </label>
+
+                            <input type="date"
+                                   id="date"
+                                   class="form-control"
+                                   required>
+
+                        </div>
+
+                        <!-- Time -->
+
+                        <div class="mb-3">
+
+                            <label for="time"
+                                   class="form-label">
+
+                                Time
+
+                            </label>
+
+                            <input type="time"
+                                   id="time"
+                                   class="form-control"
+                                   required>
+
+                        </div>
+
+                        <!-- Number of Guests -->
+
+                        <div class="mb-3">
+
+                            <label for="guests"
+                                   class="form-label">
+
+                                Number of Guests
+
+                            </label>
+
+                            <select id="guests"
+                                    class="form-select"
+                                    required>
+
+                                <option value="">Select Guests</option>
+                                <option>1 Person</option>
+                                <option>2 People</option>
+                                <option>3 People</option>
+                                <option>4 People</option>
+                                <option>5 People</option>
+                                <option>6 People</option>
+
+                            </select>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- Modal Footer -->
+
+                    <div class="modal-footer">
+
+                        <button type="button"
+                                class="btn btn-secondary"
+                                data-bs-dismiss="modal">
+
+                            Close
+
+                        </button>
+
+                        <button type="submit"
+                                class="btn btn-success">
+
+                            Confirm Booking
+
+                        </button>
+
+                    </div>
+
+                </form>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- 7. Booking Alert -->
+
+    <div id="bookingAlert"
+         class="alert alert-success position-fixed bottom-0 end-0 m-3 d-none"
+         role="status"
+         style="z-index: 1100;">
+
+        Booking form completed.
+        Demo only: no reservation was made.
+
+    </div>
+
+
+    <!-- Bootstrap JavaScript -->
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+
+    <!-- Custom JavaScript -->
+
+    <script>
+
+        // Contact Form
+
+        document.getElementById('contactForm')
+            .addEventListener('submit', function (event) {
+
+                event.preventDefault();
+
+                document.getElementById('contactAlert')
+                    .classList.remove('d-none');
+
+                this.reset();
+
+            });
+
+
+        // Booking Form
+
+        document.getElementById('bookingForm')
+            .addEventListener('submit', function (event) {
+
+                event.preventDefault();
+
+                bootstrap.Modal.getOrCreateInstance(
+                    document.getElementById('bookingModal')
+                ).hide();
+
+                document.getElementById('bookingAlert')
+                    .classList.remove('d-none');
+
+                this.reset();
+
+            });
+
+    </script>
+
+</body>
+
+</html>
